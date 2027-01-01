@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Application Security Lab · Booking events</title>
+  <style><!-- css --></style>
+</head>
+<body>
+  <header>
+    <svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40">
+      <rect width="40" height="40" fill="#143e40" rx="11"/>
+      <circle cx="27" cy="12" r="5" fill="#ffaa73"/>
+      <path d="M5 29 16 12 27 29M19 29l8-11 8 11" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/>
+    </svg>
+    Application Security Lab
+    <a href="#evidence">Test evidence ↓</a>
+  </header>
+  <main>
+    <p class="tag">Booking support · Synthetic data</p>
+    <h1>What does support need to know?</h1>
+    <p class="lead">Compare three requests for a guided hike. The first two share a booking reference.
+      Each event keeps just four fields.</p>
+    <fieldset>
+      <legend>Choose a request</legend>
+      <!-- radios -->
+    </fieldset>
+    <!-- cases -->
+    <h2>Why these four fields?</h2>
+    <dl><!-- fields --></dl>
+    <section id="evidence">
+      <h2>Contract evidence</h2>
+      <p>Vitest checks the TypeScript builder and JSON Schema against fixed examples.
+        This exercise covers a support record only. It does not certify ASVS compliance.</p>
+      <ul><!-- tests --></ul>
+      <nav aria-label="Evidence downloads">
+        <!-- downloads -->
+      </nav>
+      <h2>Decisions and checks</h2>
+      <p>Selected guidance from <a href="https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x25-V16-Security-Logging-and-Error-Handling.md">OWASP ASVS 5.0.0</a>
+        and the <a href="https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html#data-to-exclude">OWASP Logging Cheat Sheet</a>.</p>
+      <dl>
+        <div><dt>16.2.1 · Timeline</dt><dd>Match the date change and cancellation for DEMO-K7Q2. Check the outcome separately for DEMO-M4P9. See C1 and C2.</dd></div>
+        <div><dt>16.2.2 · Time</dt><dd>Convert 09:15 at UTC−03 to 12:15 UTC. C3 checks the instant. Clock synchronization is outside this simulation.</dd></div>
+        <div><dt>16.2.5 · Data to exclude</dt><dd>Project only approved values. C4 drops synthetic contact details and notes. C5 checks the closed field list and fixture values.</dd></div>
+      </dl>
+    </section>
+  </main>
+</body>
+</html>
